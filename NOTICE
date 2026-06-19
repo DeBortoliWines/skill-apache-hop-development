@@ -1,0 +1,45 @@
+Apache Hop Development Skill
+Copyright 2026 De Bortoli Wines Pty Limited
+
+This project includes original content developed for the Apache Hop Development
+Skill.
+
+Original project content includes:
+  README.md
+  SKILL.md
+  STANDARDS.md
+
+Except for Apache Hop-derived or redistributed content identified below, all
+files in this repository are owned by De Bortoli Wines Pty Limited and are
+licensed under the Apache License, Version 2.0.
+
+Generated content derived from Apache Hop materials includes:
+  REFERENCE.md
+  TRANSFORMS_*.md
+
+De Bortoli Wines Pty Limited owns original additions, organization, and
+generated commentary in these files. Apache Hop-derived portions remain subject
+to the Apache License, Version 2.0 and the Apache Hop notice below.
+
+This project also redistributes Apache Hop materials, licensed under the
+Apache License, Version 2.0.
+
+Redistributed Apache Hop content includes:
+  hop-user-manual/
+  hop-actions-documentation/
+  hop-database-documentation/
+  hop-http-documentation/
+  hop-parameters-documentation/
+  hop-transform-documentation/
+
+Apache Hop
+Copyright 2024 The Apache Software Foundation.
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+Based on source code originally developed by
+Hitachi Vantara (https://www.hitachivantara.com//).
+
+This product includes software developed by
+JADAPTIVE (https://www.jadaptive.com/)
